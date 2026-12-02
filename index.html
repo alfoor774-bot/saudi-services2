@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل الخدمات السعودية | بوابة إرشادية شاملة للمنصات الرسمية</title>
+  <meta name="description" content="دليل عربي إرشادي مستقل يجمع أهم المنصات والخدمات الحكومية الرقمية في المملكة العربية السعودية ضمن 8 فئات منظمة مع روابط رسمية موثقة." />
+  <meta property="og:title" content="دليل الخدمات السعودية | بوابة إرشادية شاملة للمنصات الرسمية" />
+  <meta property="og:description" content="وصول سريع ومنظم إلى 16 منصة حكومية سعودية رسمية عبر 8 فئات رئيسية مع بحث فوري ووضع ليلي." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            saudi: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              500: '#10b981',
+              600: '#006C35',
+              700: '#00562a',
+              800: '#004220',
+              900: '#002e16',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    }
+    .hero-pattern {
+      background-color: #006C35;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(16, 185, 129, 0.28) 0px, transparent 55%),
+        radial-gradient(at 85% 80%, rgba(0, 46, 22, 0.55) 0px, transparent 55%);
+    }
+    .dark .hero-pattern {
+      background-color: #022c22;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(0, 108, 53, 0.45) 0px, transparent 55%),
+        radial-gradient(at 85% 80%, rgba(2, 6, 23, 0.7) 0px, transparent 55%);
+    }
+    .card-hover {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased min-h-screen flex flex-col transition-colors duration-200">
+
+  <!-- Top Official Independence Notice -->
+  <div class="bg-slate-900 text-slate-200 dark:bg-slate-900 dark:border-b dark:border-slate-800 text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <i data-lucide="info" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+        <span>بوابة إرشادية مستقلة غير حكومية — جميع الروابط توجّه مباشرة إلى المنصات الرسمية المعتمدة عبر HTTPS.</span>
+      </div>
+      <button type="button" data-route="disclaimer" class="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 font-medium shrink-0">
+        إخلاء المسؤولية
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <button type="button" data-route="home" class="flex items-center gap-3 text-right group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-saudi-600 text-white flex items-center justify-center shadow-sm group-hover:bg-saudi-700 transition-colors">
+          <i data-lucide="compass" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="block font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-tight">دليل الخدمات السعودية</span>
+          <span class="block text-[11px] text-slate-500 dark:text-slate-400">بوابة إرشادية للمنصات الرقمية</span>
+        </div>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="التنقل الرئيسي" class="hidden md:flex items-center gap-1">
+        <button type="button" data-route="home" data-nav="home" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">الرئيسية</button>
+        <button type="button" data-route="about" data-nav="about" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">عن الموقع</button>
+        <button type="button" data-route="privacy" data-nav="privacy" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">سياسة الخصوصية</button>
+        <button type="button" data-route="disclaimer" data-nav="disclaimer" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">إخلاء المسؤولية</button>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          id="theme-toggle"
+          aria-label="تبديل الوضع الليلي والنهاري"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 text-sm font-medium transition-colors"
+        >
+          <span id="theme-icon-wrap" class="flex items-center">
+            <i data-lucide="moon" class="w-4 h-4"></i>
+          </span>
+          <span id="theme-label" class="hidden sm:inline">الوضع الليلي</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+        >
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 space-y-1">
+      <button type="button" data-route="home" data-nav="home" class="nav-link w-full text-right block px-3 py-2.5 rounded-lg text-sm font-medium">الرئيسية</button>
+      <button type="button" data-route="about" data-nav="about" class="nav-link w-full text-right block px-3 py-2.5 rounded-lg text-sm font-medium">عن الموقع</button>
+      <button type="button" data-route="privacy" data-nav="privacy" class="nav-link w-full text-right block px-3 py-2.5 rounded-lg text-sm font-medium">سياسة الخصوصية</button>
+      <button type="button" data-route="disclaimer" data-nav="disclaimer" class="nav-link w-full text-right block px-3 py-2.5 rounded-lg text-sm font-medium">إخلاء المسؤولية</button>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main id="app-root" class="flex-1"></main>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 left-5 z-50 hidden items-center gap-2 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-4 py-2.5 rounded-xl shadow-lg text-sm font-medium">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-saudi-600 shrink-0"></i>
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-200 dark:border-slate-800">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-9 h-9 rounded-lg bg-saudi-600 text-white flex items-center justify-center">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <span class="font-bold text-slate-900 dark:text-white text-base">دليل الخدمات السعودية</span>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            دليل رقمي تعريفي وتوجيهي يجمع الروابط الرسمية لأبرز المنصات الحكومية في المملكة العربية السعودية في مكان واحد لتسهيل الوصول دون عناء البحث.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-slate-900 dark:text-white text-sm mb-3">صفحات مهمة</h3>
+          <ul class="space-y-2 text-sm">
+            <li><button type="button" data-route="home" class="text-slate-600 dark:text-slate-400 hover:text-saudi-600 dark:hover:text-emerald-400 transition-colors">الرئيسية ودليل المنصات</button></li>
+            <li><button type="button" data-route="about" class="text-slate-600 dark:text-slate-400 hover:text-saudi-600 dark:hover:text-emerald-400 transition-colors">عن الموقع</button></li>
+            <li><button type="button" data-route="privacy" class="text-slate-600 dark:text-slate-400 hover:text-saudi-600 dark:hover:text-emerald-400 transition-colors">سياسة الخصوصية</button></li>
+            <li><button type="button" data-route="disclaimer" class="text-slate-600 dark:text-slate-400 hover:text-saudi-600 dark:hover:text-emerald-400 transition-colors">إخلاء المسؤولية</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-slate-900 dark:text-white text-sm mb-3">تذكير أمني</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            تأكد دائماً قبل إدخال بياناتك الشخصية أن رابط المنصة يبدأ بـ <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-saudi-700 dark:text-emerald-400 font-mono text-xs" dir="ltr">https://</code> وينتهي بنطاق رسمي مثل <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-saudi-700 dark:text-emerald-400 font-mono text-xs" dir="ltr">.gov.sa</code> أو <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-saudi-700 dark:text-emerald-400 font-mono text-xs" dir="ltr">.sa</code>.
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+        <p>هذا الموقع بوابة إرشادية مستقلة وليست جهة حكومية رسمية ولا تتبع لأي وزارة أو هيئة.</p>
+        <p>© 2026 دليل الخدمات السعودية</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // Centralized Expandable Data Layer (8 Categories, 16 Official Platforms)
+    // =========================================================================
+    const CATEGORIES = [
+      {
+        id: 'financial-support',
+        name: 'الدعم المالي والمساعدات الاجتماعية',
+        shortName: 'الدعم المالي',
+        icon: 'wallet',
+        accent: 'emerald',
+        description: 'برامج الدعم الحكومي النقدي، الحماية الاجتماعية، ومنصة العمل الخيري الوطنية.'
+      },
+      {
+        id: 'general-identity',
+        name: 'الخدمات الحكومية العامة والهوية',
+        shortName: 'الخدمات العامة والهوية',
+        icon: 'id-card',
+        accent: 'teal',
+        description: 'المنصات الأساسية للهوية الرقمية، الدخول الموحد، وخدمات الأفراد والمقيمين.'
+      },
+      {
+        id: 'health',
+        name: 'الصحة',
+        shortName: 'الصحة',
+        icon: 'heart-pulse',
+        accent: 'rose',
+        description: 'الخدمات الطبية الرقمية، المواعيد الصحية، والتقارير والوصفات المعتمدة.'
+      },
+      {
+        id: 'education',
+        name: 'التعليم',
+        shortName: 'التعليم',
+        icon: 'graduation-cap',
+        accent: 'indigo',
+        description: 'متابعة المسار التعليمي للطلاب، النتائج، والتسجيل المدرسي الإلكتروني.'
+      },
+      {
+        id: 'housing',
+        name: 'الإسكان',
+        shortName: 'الإسكان',
+        icon: 'home',
+        accent: 'amber',
+        description: 'حلول التملك السكني، الاستحقاق الفوري للدعم، والتصاميم والمشاريع العقارية.'
+      },
+      {
+        id: 'labor-hr',
+        name: 'العمل والموارد البشرية',
+        shortName: 'العمل والموارد البشرية',
+        icon: 'briefcase',
+        accent: 'sky',
+        description: 'تنظيم سوق العمل، توثيق العقود، العمالة المنزلية، ونظام حماية الأجور.'
+      },
+      {
+        id: 'justice',
+        name: 'العدل والتوثيق',
+        shortName: 'العدل والتوثيق',
+        icon: 'scale',
+        accent: 'violet',
+        description: 'الخدمات العدلية والقضائية، الوكالات الإلكترونية، وطلبات تملك العقارات.'
+      },
+      {
+        id: 'municipal-commercial',
+        name: 'الخدمات البلدية والتجارية',
+        shortName: 'البلدية والتجارية',
+        icon: 'building-2',
+        accent: 'cyan',
+        description: 'التراخيص التجارية والإنشائية، الخدمات البلدية، وتأهيل المطورين العقاريين.'
+      }
+    ];
+
+    const SERVICES = [
+      {
+        slug: 'citizen-account',
+        name: 'حساب المواطن',
+        categoryId: 'financial-support',
+        icon: 'coins',
+        domain: 'portal.ca.gov.sa',
+        officialUrl: 'https://portal.ca.gov.sa/',
+        summary: 'برنامج دعم نقدي حكومي يوجّه المنافع المالية للأسر والأفراد المؤهلين لتخفيف أثر الإصلاحات الاقتصادية وتعزيز كفاءة الدعم.',
+        subServices: [
+          'التسجيل في البرنامج وتحديث بيانات المستفيد والتابعين',
+          'استخدام الحاسبة التقديرية لمعرفة مبلغ الدعم المتوقع',
+          'الاستعلام عن حالة الأهلية والاستحقاق والدفعات الشهرية',
+          'تقديم الاعتراضات المالية وتحديث رقم الحساب البنكي (الآيبان)'
+        ],
+        accessMethod: 'عبر حساب المستفيد أو النفاذ الوطني الموحد (نفاذ)'
+      },
+      {
+        slug: 'social-security',
+        name: 'الضمان الاجتماعي',
+        categoryId: 'financial-support',
+        icon: 'hand-heart',
+        domain: 'sbis.hrsd.gov.sa',
+        officialUrl: 'https://sbis.hrsd.gov.sa/',
+        summary: 'منصة الدعم والحماية الاجتماعية (الضمان الاجتماعي المطور) التي تتيح التقديم على المعاش الضماني وتقييم الأهلية وبرامج التمكين للأسر الأكثر احتياجاً.',
+        subServices: [
+          'التقديم الإلكتروني على معاش الضمان الاجتماعي المطور',
+          'متابعة حالة الطلبات ونتائج دراسة الأهلية الشهرية',
+          'تحديث بيانات الأسرة والدخل والمسكن والحساب البنكي',
+          'الاطلاع على برامج التمكين والتأهيل والتدريب للمستفيدين'
+        ],
+        accessMethod: 'عبر النفاذ الوطني الموحد (نفاذ)'
+      },
+      {
+        slug: 'ehsan',
+        name: 'إحسان',
+        categoryId: 'financial-support',
+        icon: 'heart-handshake',
+        domain: 'ehsan.sa',
+        officialUrl: 'https://ehsan.sa/',
+        summary: 'المنصة الوطنية للعمل الخيري غير الربحي، تتيح توجيه التبرعات والزكاة والصدقات بشفافية وموثوقية عالية إلى المستفيدين الأشد احتياجاً.',
+        subServices: [
+          'التبرع المباشر لفرص العطاء والمشاريع الخيرية المعتمدة',
+          'المساهمة في مبادرات تيسرت وفرجت والأضاحي والسقيا',
+          'حساب وإخراج الزكاة والصدقات والتبرع الدوري التلقائي',
+          'إصدار بطاقات الهدية الخيرية ومتابعة سجل التبرعات'
+        ],
+        accessMethod: 'التسجيل برقم الجوال أو التبرع السريع'
+      },
+      {
+        slug: 'absher',
+        name: 'أبشر',
+        categoryId: 'general-identity',
+        icon: 'shield-check',
+        domain: 'www.absher.sa',
+        officialUrl: 'https://www.absher.sa/',
+        summary: 'المنصة الإلكترونية الشاملة لخدمات وزارة الداخلية للأفراد، وتغطي معاملات الأحوال المدنية والجوازات والمرور وتوصيل الوثائق الرسمية.',
+        subServices: [
+          'خدمات الأحوال المدنية: تسجيل المواليد وحجز المواعيد وتجديد الهوية',
+          'خدمات الجوازات: تجديد الإقامة وإصدار وتجديد جواز السفر وتأشيرات الخروج والعودة',
+          'خدمات المرور: تجديد رخصة السير وإصدار رخصة القيادة والاستعلام عن المخالفات',
+          'توصيل الوثائق بالبريد والتحقق من الشهادات وخدمة فرجت'
+        ],
+        accessMethod: 'اسم المستخدم وكلمة المرور أو عبر تطبيق نفاذ'
+      },
+      {
+        slug: 'tawakkalna',
+        name: 'توكلنا',
+        categoryId: 'general-identity',
+        icon: 'smartphone',
+        domain: 'ta.sdaia.gov.sa',
+        officialUrl: 'https://ta.sdaia.gov.sa/',
+        summary: 'التطبيق الوطني الشامل الذي يوحّد الوثائق الرقمية والخدمات الحكومية اليومية للمواطنين والمقيمين والزوار في واجهة آمنة واحدة.',
+        subServices: [
+          'المحفظة الرقمية لاستعراض الهوية الوطنية والإقامة ورخص القيادة',
+          'الخدمات الصحية والمواعيد والبطاقات الرقمية المعتمدة',
+          'الخدمات التعليمية وبيانات التابعين والتصاريح الرسمية',
+          'استقبال الرسائل والتنبيهات الفورية من الجهات الحكومية'
+        ],
+        accessMethod: 'تطبيق توكلنا بالتوثيق عبر أبشر أو نفاذ'
+      },
+      {
+        slug: 'nafath',
+        name: 'نفاذ',
+        categoryId: 'general-identity',
+        icon: 'fingerprint',
+        domain: 'www.iam.gov.sa',
+        officialUrl: 'https://www.iam.gov.sa/',
+        summary: 'منظومة النفاذ الوطني الموحد لإدارة الهوية الرقمية وتوفير تسجيل دخول آمن وموثوق لمئات المنصات الحكومية والخاصة.',
+        subServices: [
+          'الدخول الموحد للمنصات الحكومية والخاصة برقم الهوية أو الإقامة',
+          'المصادقة الفورية وقبول طلبات التحقق عبر تطبيق نفاذ بالسمات الحيوية',
+          'التحقق الأمني المتعدد العوامل لحماية الحسابات من التصيد',
+          'التصديق الإلكتروني على المعاملات والوثائق الرقمية'
+        ],
+        accessMethod: 'تطبيق نفاذ المرتبط بحساب أبشر'
+      },
+      {
+        slug: 'sehhaty',
+        name: 'صحتي',
+        categoryId: 'health',
+        icon: 'stethoscope',
+        domain: 'www.moh.gov.sa',
+        officialUrl: 'https://www.moh.gov.sa/eservices/sehhaty/pages/default.aspx',
+        summary: 'المنصة الصحية الموحدة لوزارة الصحة لتمكين الأفراد والتابعين من الوصول إلى الرعاية الصحية والملف الطبي الرقمي والاستشارات الفورية.',
+        subServices: [
+          'حجز واستعراض المواعيد الطبية الحضورية وعن بُعد',
+          'الاستشارات الطبية الفورية وخدمة طبيب لكل أسرة',
+          'استعراض الإجازات المرضية والتقارير الطبية والوصفات الدوائية',
+          'متابعة سجل التطعيمات والفحص قبل الزواج والمؤشرات الحيوية'
+        ],
+        accessMethod: 'تطبيق صحتي والتسجيل عبر نفاذ'
+      },
+      {
+        slug: 'noor',
+        name: 'نور',
+        categoryId: 'education',
+        icon: 'book-open',
+        domain: 'noor.moe.gov.sa',
+        officialUrl: 'https://noor.moe.gov.sa/',
+        summary: 'نظام المعلومات التعليمية الموحّد لوزارة التعليم، يربط المدارس وأولياء الأمور والطلاب والمعلمين لإدارة ومتابعة العملية التعليمية.',
+        subServices: [
+          'الاستعلام عن نتائج الطلاب والدرجات والشهادات الدراسية',
+          'تسجيل الطلاب المستجدين والنقل بين المدارس إلكترونياً',
+          'متابعة الحضور والغياب والجدول الدراسي والتوجيه الطلابي',
+          'إدارة الاختبارات والتقارير التربوية للمعلمين وقادة المدارس'
+        ],
+        accessMethod: 'بوابة النفاذ الوطني الموحد أو حساب نظام نور'
+      },
+      {
+        slug: 'sakani',
+        name: 'سكني',
+        categoryId: 'housing',
+        icon: 'key-round',
+        domain: 'sakani.sa',
+        officialUrl: 'https://sakani.sa/',
+        summary: 'المنصة الرقمية لبرنامج الإسكان لتيسير التملك السكني للأسر السعودية عبر الاستحقاق الفوري والمنتجات العقارية والتمويلية.',
+        subServices: [
+          'التحقق من الاستحقاق الفوري لمنتجات الدعم السكني',
+          'استعراض المشاريع السكنية والأراضي والوحدات الجاهزة وتحت الإنشاء',
+          'خدمة التصاميم الهندسية المعتمدة والمستشار العقاري',
+          'إصدار الشهادات وتوثيق عقود الدعم السكني إلكترونياً'
+        ],
+        accessMethod: 'رقم الهوية أو الدخول عبر النفاذ الوطني الموحد (نفاذ)'
+      },
+      {
+        slug: 'qiwa',
+        name: 'قوى',
+        categoryId: 'labor-hr',
+        icon: 'building',
+        domain: 'qiwa.sa',
+        officialUrl: 'https://qiwa.sa/ar/',
+        summary: 'المنصة الرقمية الموحدة لخدمات منظومة العمل في المملكة، تخدم المنشآت والأفراد لأتمتة العقود والرخص ونقل الخدمات.',
+        subServices: [
+          'توثيق وإدارة عقود العمل الإلكترونية للموظفين والمنشآت',
+          'إصدار وتجديد رخص العمل والتأشيرات الفورية والمؤقتة',
+          'خدمات نقل الموظفين وتعديل المهن وتقييم نطاقات المنشأة',
+          'استعراض شهادة التوطين واللوائح الداخلية وتنظيم العمل'
+        ],
+        accessMethod: 'حساب قوى بالتوثيق عبر نفاذ'
+      },
+      {
+        slug: 'musaned',
+        name: 'مساند',
+        categoryId: 'labor-hr',
+        icon: 'users',
+        domain: 'musaned.gov.sa',
+        officialUrl: 'https://musaned.gov.sa/',
+        summary: 'المنصة الرسمية لتنظيم استقدام العمالة المنزلية وإدارة العلاقة التعاقدية بشفافية بين الأفراد ومكاتب وشركات الاستقدام.',
+        subServices: [
+          'إصدار تأشيرات العمالة المنزلية وتأشيرات الأشخاص ذوي الإعاقة',
+          'الاستعلام عن حالة طلب التأشيرة والتعاقد مع مكاتب الاستقدام المعتمدة',
+          'نقل خدمات العمالة المنزلية إلكترونياً بين الأفراد أو الشركات',
+          'توثيق العقود ومتابعة شكاوى الاستقدام وحفظ حقوق الأطراف'
+        ],
+        accessMethod: 'عبر النفاذ الوطني الموحد (نفاذ)'
+      },
+      {
+        slug: 'mudad',
+        name: 'مدد',
+        categoryId: 'labor-hr',
+        icon: 'banknote',
+        domain: 'mudad.com.sa',
+        officialUrl: 'https://mudad.com.sa/',
+        summary: 'البوابة الرسمية لنظام حماية الأجور وإدارة الرواتب لمنشآت القطاع الخاص، لضمان الالتزام بصرف الأجور وحفظ حقوق العاملين.',
+        subServices: [
+          'نظام الالتزام: رفع ملفات حماية الأجور الشهرية ومتابعة نسبة الالتزام',
+          'تقديم تبريرات مخالفات الأجور ومراجعتها من قِبل الموظف',
+          'نظام إدارة الرواتب والربط البنكي المباشر لتحويل المستحقات',
+          'توثيق بيانات الأجور والتكامل مع التأمينات الاجتماعية ومنصة قوى'
+        ],
+        accessMethod: 'عبر حساب المنشأة أو الموظف بالتوثيق الإلكتروني'
+      },
+      {
+        slug: 'najiz',
+        name: 'ناجز',
+        categoryId: 'justice',
+        icon: 'gavel',
+        domain: 'www.najiz.sa',
+        officialUrl: 'https://www.najiz.sa/',
+        summary: 'المنصة الموحدة للخدمات العدلية الإلكترونية التابعة لوزارة العدل، تشمل القضاء والتنفيذ والوكالات والتوثيق العقاري والاجتماعي.',
+        subServices: [
+          'إصدار الوكالات الإلكترونية وفسخها والاستعلام عنها',
+          'تقديم الدعاوى القضائية وحضور جلسات المحاكمة عن بُعد',
+          'تقديم طلبات التنفيذ المالي والأحوال الشخصية وإثبات السداد',
+          'خدمات التوثيق العقاري والرهون والإقرارات والحالات الاجتماعية'
+        ],
+        accessMethod: 'عبر النفاذ الوطني الموحد (نفاذ) للأفراد والأعمال والمحامين'
+      },
+      {
+        slug: 'ehkaam',
+        name: 'إحكام',
+        categoryId: 'justice',
+        icon: 'file-check-2',
+        domain: 'ehkaam.sa',
+        officialUrl: 'https://ehkaam.sa/',
+        summary: 'المنصة الإلكترونية التابعة للهيئة العامة لعقارات الدولة لاستقبال ومراجعة طلبات تملك العقارات وتعديل الصكوك.',
+        subServices: [
+          'تقديم طلبات تملك العقارات وإرفاق المستندات المؤيدة',
+          'طلبات تعديل الصكوك واستكمال إجراءات الاستحكام السابقة',
+          'الربط مع المكاتب الهندسية المعتمدة لرفع المخططات المساحية',
+          'متابعة حالة الطلبات والإشعارات والرد على الاستفسارات'
+        ],
+        accessMethod: 'عبر حساب المنصة والتوثيق الإلكتروني'
+      },
+      {
+        slug: 'balady',
+        name: 'بلدي',
+        categoryId: 'municipal-commercial',
+        icon: 'store',
+        domain: 'balady.gov.sa',
+        officialUrl: 'https://balady.gov.sa/',
+        summary: 'البوابة الوطنية للخدمات البلدية التابعة لوزارة البلديات والإسكان، وتتيح إصدار التراخيص التجارية والإنشائية والشهادات الصحية.',
+        subServices: [
+          'إصدار وتجديد وإلغاء الرخص التجارية ورخص الأنشطة المهنية',
+          'إصدار الرخص الإنشائية والقرارات المساحية والتفويض الإلكتروني',
+          'إصدار الشهادات الصحية للعاملين ومتابعة معاملات الأمانات والبلديات',
+          'الخدمات المعلوماتية والتفاعلية وتقديم البلاغات والمقترحات البلدية'
+        ],
+        accessMethod: 'عبر النفاذ الوطني الموحد (نفاذ)'
+      },
+      {
+        slug: 'etmam',
+        name: 'إتمام',
+        categoryId: 'municipal-commercial',
+        icon: 'hard-hat',
+        domain: 'momah.gov.sa',
+        officialUrl: 'https://momah.gov.sa/ar/e-services/tahyl-almtwr-alqary',
+        summary: 'مركز خدمات المطورين العقاريين التابع لوزارة البلديات والإسكان (ضمن منظومة بلدي أعمال) لتسريع اعتمادات وموافقات مشاريع التطوير العقاري.',
+        subServices: [
+          'تسجيل وتأهيل المطور العقاري للاستفادة من حزم الدعم والاسترداد الضريبي',
+          'اعتماد المخططات الهندسية ومشاريع التطوير العقاري الكبرى',
+          'تسريع رخص البناء والتنسيق الإلكتروني مع الجهات الخدمية المعنية',
+          'خدمات الاستشارات والمتابعة الشاملة للمطورين عبر بوابة بلدي أعمال'
+        ],
+        accessMethod: 'عبر بوابة بلدي أعمال والنفاذ الوطني الموحد (نفاذ)'
+      }
+    ];
+
+    // =========================================================================
+    // Application State
+    // =========================================================================
+    const state = {
+      view: 'home',
+      activeSlug: null,
+      searchQuery: '',
+      selectedCategory: 'all',
+      darkMode: false,
+      bookmarks: [],
+      mobileMenuOpen: false
+    };
+
+    const STORAGE_THEME_KEY = 'sa_services_theme';
+    const STORAGE_BOOKMARKS_KEY = 'sa_services_bookmarks';
+
+    function loadPersistedState() {
+      try {
+        const savedTheme = localStorage.getItem(STORAGE_THEME_KEY);
+        if (savedTheme === 'dark') {
+          state.darkMode = true;
+        } else if (savedTheme === 'light') {
+          state.darkMode = false;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          state.darkMode = true;
+        }
+        const savedBookmarks = localStorage.getItem(STORAGE_BOOKMARKS_KEY);
+        if (savedBookmarks) {
+          const parsed = JSON.parse(savedBookmarks);
+          if (Array.isArray(parsed)) {
+            state.bookmarks = parsed.filter(s => SERVICES.some(item => item.slug === s));
+          }
+        }
+      } catch (e) {
+        // Ignore storage restrictions in sandboxed environments
+      }
+      applyTheme();
+    }
+
+    function saveTheme() {
+      try {
+        localStorage.setItem(STORAGE_THEME_KEY, state.darkMode ? 'dark' : 'light');
+      } catch (e) {}
+    }
+
+    function saveBookmarks() {
+      try {
+        localStorage.setItem(STORAGE_BOOKMARKS_KEY, JSON.stringify(state.bookmarks));
+      } catch (e) {}
+    }
+
+    function applyTheme() {
+      const root = document.documentElement;
+      if (state.darkMode) {
+        root.classList.add('dark');
+      } else {
+        root.classList.remove('dark');
+      }
+      const iconWrap = document.getElementById('theme-icon-wrap');
+      const label = document.getElementById('theme-label');
+      if (iconWrap && label) {
+        iconWrap.innerHTML = state.darkMode
+          ? '<i data-lucide="sun" class="w-4 h-4 text-amber-400"></i>'
+          : '<i data-lucide="moon" class="w-4 h-4"></i>';
+        label.textContent = state.darkMode ? 'الوضع النهاري' : 'الوضع الليلي';
+      }
+      refreshIcons();
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toast-message');
+      if (!toast || !msgEl) return;
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2400);
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function getCategory(id) {
+      return CATEGORIES.find(c => c.id === id) || CATEGORIES[0];
+    }
+
+    function getFilteredServices() {
+      const q = state.searchQuery.trim().toLowerCase();
+      return SERVICES.filter(service => {
+        if (state.selectedCategory !== 'all' && service.categoryId !== state.selectedCategory) {
+          return false;
+        }
+        if (!q) return true;
+        const cat = getCategory(service.categoryId);
+        const haystack = [
+          service.name,
+          service.domain,
+          service.summary,
+          cat.name,
+          cat.shortName,
+          ...service.subServices
+        ].join(' ').toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function toggleBookmark(slug) {
+      const idx = state.bookmarks.indexOf(slug);
+      const svc = SERVICES.find(s => s.slug === slug);
+      if (idx >= 0) {
+        state.bookmarks.splice(idx, 1);
+        showToast(svc ? `تمت إزالة "${svc.name}" من المفضلة` : 'تمت الإزالة من المفضلة');
+      } else {
+        state.bookmarks.push(slug);
+        showToast(svc ? `تم حفظ "${svc.name}" في الوصول السريع` : 'تم الحفظ في المفضلة');
+      }
+      saveBookmarks();
+      render();
+    }
+
+    // =========================================================================
+    // Routing
+    // =========================================================================
+    function navigate(view, slug = null) {
+      state.view = view;
+      state.activeSlug = slug;
+      state.mobileMenuOpen = false;
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      if (mobileMenu) mobileMenu.classList.add('hidden');
+      if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+
+      const newHash = view === 'service' && slug
+        ? `#/service/${slug}`
+        : view === 'home'
+          ? '#/'
+          : `#/${view}`;
+
+      if (window.location.hash !== newHash) {
+        try {
+          window.history.replaceState(null, '', newHash);
+        } catch (e) {
+          window.location.hash = newHash;
+        }
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function syncFromHash() {
+      const hash = window.location.hash || '#/';
+      if (hash.startsWith('#/service/')) {
+        const slug = hash.replace('#/service/', '').split('?')[0];
+        if (SERVICES.some(s => s.slug === slug)) {
+          state.view = 'service';
+          state.activeSlug = slug;
+          return;
+        }
+      } else if (hash === '#/about') {
+        state.view = 'about';
+        state.activeSlug = null;
+        return;
+      } else if (hash === '#/privacy') {
+        state.view = 'privacy';
+        state.activeSlug = null;
+        return;
+      } else if (hash === '#/disclaimer') {
+        state.view = 'disclaimer';
+        state.activeSlug = null;
+        return;
+      }
+      state.view = 'home';
+      state.activeSlug = null;
+    }
+
+    function updateActiveNav() {
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const target = btn.getAttribute('data-nav');
+        const isActive = (state.view === target) || (state.view === 'service' && target === 'home');
+        btn.className = isActive
+          ? 'nav-link px-3.5 py-2 rounded-lg text-sm font-semibold bg-saudi-50 dark:bg-saudi-900/50 text-saudi-700 dark:text-emerald-300 transition-colors'
+          : 'nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+        if (btn.closest('#mobile-menu')) {
+          btn.classList.add('w-full', 'text-right', 'block');
+        }
+      });
+    }
+
+    // =========================================================================
+    // View Templates
+    // =========================================================================
+    function renderServiceCard(service) {
+      const cat = getCategory(service.categoryId);
+      const isBookmarked = state.bookmarks.includes(service.slug);
+      return `
+        <article class="card-hover bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-saudi-600/40 dark:hover:border-emerald-500/40">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3.5">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-saudi-50 dark:bg-saudi-900/40 text-saudi-600 dark:text-emerald-400 flex items-center justify-center shrink-0 border border-saudi-100 dark:border-saudi-800/60">
+                  <i data-lucide="${service.icon}" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-base text-slate-900 dark:text-white leading-snug">${escapeHtml(service.name)}</h3>
+                  <span class="inline-block text-[11px] font-medium text-saudi-700 dark:text-emerald-400 bg-saudi-50 dark:bg-saudi-900/40 px-2 py-0.5 rounded-md mt-1">
+                    ${escapeHtml(cat.shortName)}
+                  </span>
+                </div>
+              </div>
+              <button
+                type="button"
+                data-bookmark="${service.slug}"
+                aria-label="${isBookmarked ? 'إزالة من الوصول السريع' : 'حفظ في الوصول السريع'}"
+                title="${isBookmarked ? 'محفوظ في الوصول السريع' : 'حفظ في الوصول السريع'}"
+                class="p-2 rounded-lg transition-colors ${isBookmarked
+                  ? 'text-amber-500 bg-amber-50 dark:bg-amber-950/50'
+                  : 'text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'}"
+              >
+                <i data-lucide="bookmark" class="w-4 h-4 ${isBookmarked ? 'fill-current' : ''}"></i>
+              </button>
+            </div>
+
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4 line-clamp-3">
+              ${escapeHtml(service.summary)}
+            </p>
+
+            <div class="space-y-1.5 mb-5">
+              ${service.subServices.slice(0, 2).map(item => `
+                <div class="flex items-start gap-2 text-xs text-slate-500 dark:text-slate-400">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-saudi-600 dark:text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span class="line-clamp-1">${escapeHtml(item)}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2">
+            <button
+              type="button"
+              data-service="${service.slug}"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-saudi-600 hover:bg-saudi-700 text-white text-sm font-medium transition-colors"
+            >
+              <span>تفاصيل الخدمة</span>
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            </button>
+            <a
+              href="${service.officialUrl}"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="زيارة المنصة الرسمية (${escapeHtml(service.domain)})"
+              aria-label="زيارة المنصة الرسمية لـ ${escapeHtml(service.name)}"
+              class="inline-flex items-center justify-center w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-saudi-600 hover:text-saudi-600 dark:hover:border-emerald-400 dark:hover:text-emerald-400 transition-colors shrink-0"
+            >
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderHomeView() {
+      const filtered = getFilteredServices();
+      const bookmarkedServices = state.bookmarks
+        .map(slug => SERVICES.find(s => s.slug === slug))
+        .filter(Boolean);
+
+      // Group filtered services by category when showing all and no search, or show grouped results
+      const groupedCategories = CATEGORIES.map(cat => ({
+        ...cat,
+        items: filtered.filter(s => s.categoryId === cat.id)
+      })).filter(group => group.items.length > 0);
+
+      return `
+        <!-- Hero Section -->
+        <section class="hero-pattern text-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="max-w-3xl mx-auto text-center">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm text-emerald-100 text-xs font-medium mb-5 border border-white/15">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                روابط رسمية موثقة بالكامل — 8 فئات رئيسية و16 منصة وطنية
+              </span>
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-4 leading-tight">
+                دليلك السريع للخدمات الحكومية السعودية
+              </h1>
+              <p class="text-emerald-50/90 text-sm sm:text-base mb-8 leading-relaxed max-w-2xl mx-auto">
+                ابحث وتصفّح أبرز المنصات الرقمية في المملكة العربية السعودية مصنّفة بوضوح مع تفاصيل الخدمات الفرعية وروابط مباشرة للمنصات الرسمية.
+              </p>
+
+              <!-- Instant Search Bar -->
+              <div class="relative max-w-2xl mx-auto">
+                <div class="relative flex items-center">
+                  <span class="absolute right-4 text-slate-400 pointer-events-none">
+                    <i data-lucide="search" class="w-5 h-5"></i>
+                  </span>
+                  <input
+                    id="search-input"
+                    type="search"
+                    value="${escapeHtml(state.searchQuery)}"
+                    placeholder="ابحث باسم المنصة أو الخدمة... مثال: أبشر، رخصة، تأشيرة، ضمان، وكالة"
+                    aria-label="البحث الفوري في الخدمات الحكومية"
+                    class="w-full pr-12 pl-12 py-4 rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-white placeholder:text-slate-400 shadow-xl border-2 border-transparent focus:border-emerald-300 focus:outline-none text-sm sm:text-base"
+                  />
+                  ${state.searchQuery ? `
+                    <button
+                      type="button"
+                      id="clear-search-btn"
+                      aria-label="مسح البحث"
+                      class="absolute left-3 p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                  ` : ''}
+                </div>
+              </div>
+
+              <!-- Quick Stats -->
+              <div class="mt-8 grid grid-cols-3 gap-3 max-w-lg mx-auto text-center">
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl py-2.5 px-3 border border-white/10">
+                  <div class="text-xl sm:text-2xl font-bold">8</div>
+                  <div class="text-[11px] sm:text-xs text-emerald-100">فئات منظمة</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl py-2.5 px-3 border border-white/10">
+                  <div class="text-xl sm:text-2xl font-bold">16</div>
+                  <div class="text-[11px] sm:text-xs text-emerald-100">منصة رسمية</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl py-2.5 px-3 border border-white/10">
+                  <div class="text-xl sm:text-2xl font-bold">HTTPS</div>
+                  <div class="text-[11px] sm:text-xs text-emerald-100">روابط آمنة</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Main Directory Content -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+
+          <!-- Bookmarked Quick Access Bar -->
+          ${bookmarkedServices.length > 0 ? `
+            <section class="mb-8 bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200/80 dark:border-amber-800/40 rounded-2xl p-4">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-2 text-amber-800 dark:text-amber-300 font-semibold text-sm">
+                  <i data-lucide="bookmark" class="w-4 h-4 fill-current"></i>
+                  <span>الوصول السريع المحفوظ (${bookmarkedServices.length})</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                ${bookmarkedServices.map(svc => `
+                  <button
+                    type="button"
+                    data-service="${svc.slug}"
+                    class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-amber-200 dark:border-amber-800/60 text-sm font-medium text-slate-800 dark:text-slate-100 hover:border-saudi-600 transition-colors shadow-sm"
+                  >
+                    <i data-lucide="${svc.icon}" class="w-4 h-4 text-saudi-600 dark:text-emerald-400"></i>
+                    <span>${escapeHtml(svc.name)}</span>
+                  </button>
+                `).join('')}
+              </div>
+            </section>
+          ` : ''}
+
+          <!-- Category Filter Bar -->
+          <section aria-label="تصفية حسب الفئة" class="mb-8">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <h2 class="text-sm font-semibold text-slate-700 dark:text-slate-300">تصفية حسب الفئة</h2>
+              <span class="text-xs text-slate-500 dark:text-slate-400">
+                عرض <strong class="text-slate-900 dark:text-white">${filtered.length}</strong> من ${SERVICES.length} منصة
+              </span>
+            </div>
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2">
+              <button
+                type="button"
+                data-category="all"
+                class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium transition-colors ${state.selectedCategory === 'all'
+                  ? 'bg-saudi-600 text-white shadow-sm'
+                  : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-saudi-600/50'}"
+              >
+                <i data-lucide="layout-grid" class="w-4 h-4"></i>
+                <span>الكل (${SERVICES.length})</span>
+              </button>
+              ${CATEGORIES.map(cat => {
+                const count = SERVICES.filter(s => s.categoryId === cat.id).length;
+                const active = state.selectedCategory === cat.id;
+                return `
+                  <button
+                    type="button"
+                    data-category="${cat.id}"
+                    class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium transition-colors ${active
+                      ? 'bg-saudi-600 text-white shadow-sm'
+                      : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-saudi-600/50'}"
+                  >
+                    <i data-lucide="${cat.icon}" class="w-4 h-4"></i>
+                    <span>${escapeHtml(cat.shortName)} (${count})</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <!-- Results / Categorized Sections -->
+          ${groupedCategories.length === 0 ? `
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-12 text-center">
+              <div class="w-14 h-14 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-400 flex items-center justify-center mx-auto mb-4">
+                <i data-lucide="search-x" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-2">لا توجد نتائج مطابقة</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mb-5">جرّب البحث بكلمة أخرى مثل "أبشر" أو "قوى" أو إعادة تعيين التصفية.</p>
+              <button
+                type="button"
+                id="reset-filters-btn"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-saudi-600 hover:bg-saudi-700 text-white text-sm font-medium transition-colors"
+              >
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                <span>عرض جميع الخدمات</span>
+              </button>
+            </div>
+          ` : `
+            <div class="space-y-12">
+              ${groupedCategories.map(group => `
+                <section id="cat-${group.id}" class="scroll-mt-24">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5 pb-3 border-b border-slate-200 dark:border-slate-800">
+                    <div class="flex items-center gap-3">
+                      <div class="w-10 h-10 rounded-xl bg-saudi-600 text-white flex items-center justify-center shrink-0">
+                        <i data-lucide="${group.icon}" class="w-5 h-5"></i>
+                      </div>
+                      <div>
+                        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">${escapeHtml(group.name)}</h2>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">${escapeHtml(group.description)}</p>
+                      </div>
+                    </div>
+                    <span class="self-start sm:self-center text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                      ${group.items.length} ${group.items.length === 1 ? 'منصة' : group.items.length === 2 ? 'منصتان' : 'منصات'}
+                    </span>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    ${group.items.map(renderServiceCard).join('')}
+                  </div>
+                </section>
+              `).join('')}
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    function renderServiceDetailView(slug) {
+      const service = SERVICES.find(s => s.slug === slug);
+      if (!service) return renderHomeView();
+      const cat = getCategory(service.categoryId);
+      const related = SERVICES.filter(s => s.categoryId === service.categoryId && s.slug !== service.slug);
+      const isBookmarked = state.bookmarks.includes(service.slug);
+
+      return `
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+          <!-- Breadcrumb -->
+          <nav aria-label="مسار التنقل" class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-6">
+            <button type="button" data-route="home" class="hover:text-saudi-600 dark:hover:text-emerald-400 transition-colors">الرئيسية</button>
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            <button type="button" data-jump-category="${cat.id}" class="hover:text-saudi-600 dark:hover:text-emerald-400 transition-colors">${escapeHtml(cat.name)}</button>
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            <span class="text-slate-900 dark:text-white font-semibold">${escapeHtml(service.name)}</span>
+          </nav>
+
+          <!-- Main Service Card -->
+          <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+            <div class="p-6 sm:p-8 border-b border-slate-100 dark:border-slate-800 bg-gradient-to-l from-saudi-50/70 to-transparent dark:from-saudi-900/20">
+              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-5">
+                <div class="flex items-start gap-4">
+                  <div class="w-16 h-16 rounded-2xl bg-saudi-600 text-white flex items-center justify-center shrink-0 shadow-md">
+                    <i data-lucide="${service.icon}" class="w-8 h-8"></i>
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-2">
+                      <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-saudi-100 dark:bg-saudi-900/60 text-saudi-800 dark:text-emerald-300">
+                        <i data-lucide="${cat.icon}" class="w-3.5 h-3.5"></i>
+                        ${escapeHtml(cat.name)}
+                      </span>
+                      <span class="inline-flex items-center gap-1 text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" dir="ltr">
+                        <i data-lucide="lock" class="w-3 h-3 text-emerald-600 dark:text-emerald-400"></i>
+                        ${escapeHtml(service.domain)}
+                      </span>
+                    </div>
+                    <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">${escapeHtml(service.name)}</h1>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    data-bookmark="${service.slug}"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border text-sm font-medium transition-colors ${isBookmarked
+                      ? 'border-amber-300 bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300'
+                      : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800'}"
+                  >
+                    <i data-lucide="bookmark" class="w-4 h-4 ${isBookmarked ? 'fill-current' : ''}"></i>
+                    <span>${isBookmarked ? 'محفوظة' : 'حفظ'}</span>
+                  </button>
+                </div>
+              </div>
+
+              <p class="mt-5 text-slate-700 dark:text-slate-300 text-base leading-relaxed">
+                ${escapeHtml(service.summary)}
+              </p>
+
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <a
+                  href="${service.officialUrl}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-saudi-600 hover:bg-saudi-700 text-white font-semibold text-sm sm:text-base shadow-sm transition-colors"
+                >
+                  <span>زيارة المنصة الرسمية</span>
+                  <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+                <button
+                  type="button"
+                  data-copy-url="${service.officialUrl}"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium transition-colors"
+                >
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                  <span>نسخ الرابط الرسمي</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Sub-services -->
+            <div class="p-6 sm:p-8 space-y-6">
+              <div>
+                <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4 flex items-center gap-2">
+                  <i data-lucide="list-checks" class="w-5 h-5 text-saudi-600 dark:text-emerald-400"></i>
+                  <span>أبرز الخدمات الفرعية</span>
+                </h2>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  ${service.subServices.map(item => `
+                    <li class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                      <span class="w-6 h-6 rounded-full bg-saudi-100 dark:bg-saudi-900/60 text-saudi-700 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                      </span>
+                      <span class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(item)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+
+              <!-- Access & Security Info -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-900/60">
+                  <div class="flex items-center gap-2 text-saudi-700 dark:text-emerald-400 font-semibold text-sm mb-1.5">
+                    <i data-lucide="key" class="w-4 h-4"></i>
+                    <span>طريقة الدخول المعتادة</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHtml(service.accessMethod)}</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+                  <div class="flex items-center gap-2 text-slate-800 dark:text-slate-200 font-semibold text-sm mb-1.5">
+                    <i data-lucide="shield-alert" class="w-4 h-4 text-saudi-600 dark:text-emerald-400"></i>
+                    <span>تنويه إرشادي</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    هذا الدليل لا يطلب أي بيانات دخول؛ يتم تنفيذ جميع المعاملات مباشرة داخل الموقع الرسمي للمنصة.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Related Services -->
+          ${related.length > 0 ? `
+            <section class="mt-10">
+              <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">خدمات أخرى في فئة ${escapeHtml(cat.shortName)}</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                ${related.map(renderServiceCard).join('')}
+              </div>
+            </section>
+          ` : ''}
+
+          <div class="mt-8">
+            <button
+              type="button"
+              data-route="home"
+              class="inline-flex items-center gap-2 text-sm font-medium text-saudi-700 dark:text-emerald-400 hover:underline"
+            >
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              <span>العودة إلى جميع الخدمات</span>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStaticPage(type) {
+      const pages = {
+        about: {
+          icon: 'compass',
+          title: 'عن الموقع',
+          subtitle: 'دليل إرشادي رقمي يسهّل الوصول إلى المنصات الحكومية السعودية الرسمية',
+          sections: [
+            {
+              heading: 'رسالة البوابة',
+              body: 'يهدف «دليل الخدمات السعودية» إلى توفير مرجع عربي منظم وسريع يجمع أبرز المنصات والخدمات الحكومية الرقمية في المملكة العربية السعودية ضمن ثماني فئات واضحة، ليساعد المواطنين والمقيمين والزوار وأصحاب الأعمال في الوصول إلى الرابط الرسمي الصحيح خلال ثوانٍ.'
+            },
+            {
+              heading: 'منهجية التحقق من الروابط',
+              body: 'نعتمد حصرياً على الروابط الرسمية المعتمدة التي تعمل عبر بروتوكول التشفير الآمن HTTPS والنطاقات الوطنية الرسمية (.gov.sa و .sa)، مع إعادة صياغة الأوصاف بشكل إرشادي مبسّط دون نسخ محتوى محمي أو استخدام شعارات رسمية.'
+            },
+            {
+              heading: 'استقلالية المنصة',
+              body: 'هذا الموقع مشروع دليلي وتوجيهي مستقل تماماً، ولا يمثل أي وزارة أو هيئة حكومية، ولا يقدّم خدمات تنفيذ المعاملات بالإنابة، بل يوجّهك مباشرة إلى المنصة الرسمية المختصة.'
+            }
+          ]
+        },
+        privacy: {
+          icon: 'lock',
+          title: 'سياسة الخصوصية',
+          subtitle: 'نحترم خصوصيتك بالكامل — لا نجمع ولا نخزّن أي بيانات شخصية',
+          sections: [
+            {
+              heading: 'عدم جمع البيانات الشخصية',
+              body: 'لا يتطلب تصفح هذا الدليل إنشاء حساب أو تسجيل دخول، ولا يطلب منك إدخال رقم الهوية الوطنية أو الإقامة أو رقم الجوال أو أي بيانات مالية أو شخصية في أي صفحة من صفحاته.'
+            },
+            {
+              heading: 'التخزين المحلي في متصفحك فقط',
+              body: 'يستخدم الموقع التخزين المحلي (Local Storage) على جهازك فقط لحفظ تفضيل المظهر (الوضع الليلي أو النهاري) وقائمة الخدمات التي قمت بحفظها في «الوصول السريع». لا تُرسل هذه التفضيلات إلى أي خادم خارجي.'
+            },
+            {
+              heading: 'الروابط الخارجية للمنصات الرسمية',
+              body: 'عند النقر على زر «زيارة المنصة الرسمية»، تنتقل إلى الموقع الرسمي للجهة المعنية في تبويب جديد، وتخضع تجربتك هناك لسياسة الخصوصية وشروط الاستخدام الخاصة بتلك المنصة.'
+            }
+          ]
+        },
+        disclaimer: {
+          icon: 'alert-triangle',
+          title: 'إخلاء المسؤولية',
+          subtitle: 'توضيح قانوني حول طبيعة الموقع كمصدر إرشادي غير حكومي',
+          sections: [
+            {
+              heading: 'جهة غير حكومية',
+              body: '«دليل الخدمات السعودية» هو بوابة إرشادية وتعريفية مستقلة، وليست جهة حكومية، ولا تتبع لأي وزارة أو هيئة أو مؤسسة رسمية في المملكة العربية السعودية.'
+            },
+            {
+              heading: 'دقة المعلومات وتحديثها',
+              body: 'نبذل قصارى جهدنا للتحقق من صحة الروابط الرسمية ودقة الأوصاف العامة، غير أن إجراءات الخدمات الحكومية وشروط الأهلية والروابط قد تتغير من قِبل الجهات الرسمية في أي وقت، لذا يبقى المرجع النهائي والمعتمد هو المنصة الرسمية للخدمة.'
+            },
+            {
+              heading: 'الملكية الفكرية والعلامات التجارية',
+              body: 'جميع أسماء المنصات الحكومية المذكورة تعود ملكيتها للجهات الرسمية المعنية، وتُذكر هنا لأغراض الإرشاد والتوجيه فقط دون استخدام أي شعارات أو هويات بصرية محمية.'
+            }
+          ]
+        }
+      };
+
+      const page = pages[type] || pages.about;
+      return `
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 sm:p-10 shadow-sm">
+            <div class="flex items-center gap-4 mb-6 pb-6 border-b border-slate-100 dark:border-slate-800">
+              <div class="w-14 h-14 rounded-2xl bg-saudi-50 dark:bg-saudi-900/40 text-saudi-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                <i data-lucide="${page.icon}" class="w-7 h-7"></i>
+              </div>
+              <div>
+                <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">${escapeHtml(page.title)}</h1>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">${escapeHtml(page.subtitle)}</p>
+              </div>
+            </div>
+
+            <div class="space-y-6">
+              ${page.sections.map(sec => `
+                <section>
+                  <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-2">${escapeHtml(sec.heading)}</h2>
+                  <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(sec.body)}</p>
+                </section>
+              `).join('')}
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800">
+              <button
+                type="button"
+                data-route="home"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-saudi-600 hover:bg-saudi-700 text-white text-sm font-medium transition-colors"
+              >
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                <span>العودة إلى الرئيسية</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // Render & Event Delegation
+    // =========================================================================
+    function render() {
+      const root = document.getElementById('app-root');
+      if (!root) return;
+
+      const activeElId = document.activeElement ? document.activeElement.id : null;
+      const selectionStart = document.activeElement && document.activeElement.selectionStart;
+
+      if (state.view === 'home') {
+        root.innerHTML = renderHomeView();
+      } else if (state.view === 'service') {
+        root.innerHTML = renderServiceDetailView(state.activeSlug);
+      } else {
+        root.innerHTML = renderStaticPage(state.view);
+      }
+
+      updateActiveNav();
+      refreshIcons();
+
+      // Restore search focus smoothly during live typing
+      if (activeElId === 'search-input') {
+        const input = document.getElementById('search-input');
+        if (input) {
+          input.focus();
+          if (typeof selectionStart === 'number') {
+            input.setSelectionRange(selectionStart, selectionStart);
+          }
+        }
+      }
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast('تم نسخ الرابط الرسمي بنجاح'))
+          .catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم نسخ الرابط الرسمي بنجاح');
+      } catch (e) {
+        showToast('تعذّر النسخ التلقائي');
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.addEventListener('click', (e) => {
+      const routeBtn = e.target.closest('[data-route]');
+      if (routeBtn) {
+        navigate(routeBtn.getAttribute('data-route'));
+        return;
+      }
+
+      const serviceBtn = e.target.closest('[data-service]');
+      if (serviceBtn) {
+        navigate('service', serviceBtn.getAttribute('data-service'));
+        return;
+      }
+
+      const catBtn = e.target.closest('[data-category]');
+      if (catBtn) {
+        state.selectedCategory = catBtn.getAttribute('data-category');
+        render();
+        return;
+      }
+
+      const jumpCatBtn = e.target.closest('[data-jump-category]');
+      if (jumpCatBtn) {
+        state.selectedCategory = jumpCatBtn.getAttribute('data-jump-category');
+        navigate('home');
+        return;
+      }
+
+      const bookmarkBtn = e.target.closest('[data-bookmark]');
+      if (bookmarkBtn) {
+        toggleBookmark(bookmarkBtn.getAttribute('data-bookmark'));
+        return;
+      }
+
+      const copyBtn = e.target.closest('[data-copy-url]');
+      if (copyBtn) {
+        copyText(copyBtn.getAttribute('data-copy-url'));
+        return;
+      }
+
+      if (e.target.closest('#clear-search-btn')) {
+        state.searchQuery = '';
+        render();
+        const input = document.getElementById('search-input');
+        if (input) input.focus();
+        return;
+      }
+
+      if (e.target.closest('#reset-filters-btn')) {
+        state.searchQuery = '';
+        state.selectedCategory = 'all';
+        render();
+        return;
+      }
+
+      if (e.target.closest('#theme-toggle')) {
+        state.darkMode = !state.darkMode;
+        saveTheme();
+        applyTheme();
+        return;
+      }
+
+      if (e.target.closest('#mobile-menu-btn')) {
+        state.mobileMenuOpen = !state.mobileMenuOpen;
+        const menu = document.getElementById('mobile-menu');
+        const btn = document.getElementById('mobile-menu-btn');
+        if (menu) menu.classList.toggle('hidden', !state.mobileMenuOpen);
+        if (btn) btn.setAttribute('aria-expanded', String(state.mobileMenuOpen));
+      }
+    });
+
+    document.addEventListener('input', (e) => {
+      if (e.target && e.target.id === 'search-input') {
+        state.searchQuery = e.target.value;
+        render();
+      }
+    });
+
+    window.addEventListener('hashchange', () => {
+      syncFromHash();
+      render();
+    });
+
+    // Boot
+    loadPersistedState();
+    syncFromHash();
+    render();
+  </script>
+</body>
+</html>
